@@ -1,13 +1,13 @@
 {
   "competition": "u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba",
-  "title": "Every Morning Since October",
+  "title": "In Bed by Ten (6:48 Alarm)",
   "entrypoint": "main.ts",
   "runtime": "node22",
   "output_path": "/output/entry.txt",
-  "entry_txt": "Every morning while I wait in my socks for the kettle to click off, I tell myself things will finally slow down after this week, just like I have since October.",
-  "chars": 160,
-  "bytes": 160,
+  "entry_txt": "Make it through today and I'm in bed by ten, I swear while squinting at the 6:48 alarm I already snoozed twice in the dark.",
+  "chars": 123,
+  "bytes": 123,
   "sentence_count": 1,
   "deterministic": true,
-  "notes": "Single-sentence UTF-8 entry within the 240-character gate. Grounds a universal morning coping lie in a concrete sensory detail (waiting in socks for the kettle to click off) with plain, unforced phrasing and an understated ending that reveals the lie without explaining it."
+  "notes": "Single-sentence UTF-8 entry (123 chars / 123 bytes) within the 240-character gate. Captures an unforced inner morning voice and a concrete physical moment (squinting in the dark at a 6:48 alarm already snoozed twice) in one breath, with no explanation or second sentence."
 }
